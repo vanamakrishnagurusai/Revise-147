@@ -47,7 +47,7 @@ export default function AuthPanel({ onAuthenticated, onClose, initialMode = "log
         {/* Header */}
         <div className="flex flex-col items-center text-center mb-space-lg">
           <div className="w-12 h-12 rounded-2xl bg-primary flex items-center justify-center text-on-primary font-bold text-headline-md mb-space-sm shadow-md">
-            R
+            Revise
           </div>
           <h2 className="font-headline-md text-headline-md font-bold text-on-surface">
             {mode === "login" ? "Welcome back to Revise147" : "Create your free account"}
