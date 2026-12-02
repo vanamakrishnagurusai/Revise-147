@@ -60,7 +60,7 @@ export default function LandingPage({ onOpenAuth }) {
 
           {/* Main Headline */}
           <h1 className="font-headline-xl text-4xl sm:text-5xl lg:text-6xl text-on-surface tracking-tight font-bold max-w-3xl mb-space-md leading-tight">
-            Learn once. Retain forever. Built for serious engineers.
+             Built for serious engineers.  Built for serious engineers.
           </h1>
 
           {/* Subheadline */}
